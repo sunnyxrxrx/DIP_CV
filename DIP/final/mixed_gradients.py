@@ -6,7 +6,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-from utils import save_global_comparison, save_zoom_comparison, naive_copy_paste, _choose_zoom_centers, _write_text
+from DIP_CV.DIP.final.utils import save_global_comparison, save_zoom_comparison, naive_copy_paste, _choose_zoom_centers, _write_text
 from Possion.poisson_cloner import PoissonCloner
 
 

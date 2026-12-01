@@ -13,7 +13,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-from utils import _read_grayscale_float64, _write_text
+from DIP_CV.DIP.final.utils import _read_grayscale_float64, _write_text
 
 
 def _forward_gradients(s: np.ndarray) -> Tuple[np.ndarray, np.ndarray]:

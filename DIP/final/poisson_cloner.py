@@ -4,7 +4,7 @@ from dataclasses import dataclass
 import numpy as np
 import scipy.sparse as sp
 from scipy.sparse.linalg import spsolve
-from utils import _read_color_float64, _read_mask_bool, BuildInfo
+from DIP_CV.DIP.final.utils import _read_color_float64, _read_mask_bool, BuildInfo
 
 Mode = Literal["seamless", "mixed"]
 

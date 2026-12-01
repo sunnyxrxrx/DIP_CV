@@ -10,9 +10,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 from Possion.poisson_cloner import PoissonCloner
-from utils import _read_color_float64, _read_mask_bool, naive_copy_paste
-from utils import _save_color, _save_mask_png, _save_side_by_side, _write_text
-from utils import save_zoom_comparison, _choose_zoom_centers
+from DIP_CV.DIP.final.utils import _read_color_float64, _read_mask_bool, naive_copy_paste
+from DIP_CV.DIP.final.utils import _save_color, _save_mask_png, _save_side_by_side, _write_text
+from DIP_CV.DIP.final.utils import save_zoom_comparison, _choose_zoom_centers
 
 
 
