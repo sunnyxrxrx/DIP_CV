@@ -1,0 +1,23 @@
+Linear planar camera calibration (no distortion / no refinement)
+Images used: 25 / 25
+Image size (width, height): 964, 686
+Inner corners (cols, rows): 31, 23
+Central width/height ratio for calibration: 0.7
+Evaluation: all detected corners in each calibrated image
+Pixel coordinates: original images, including white borders
+
+Detection: original / 2x / anisotropic resize; image 21 has a manual ROI.
+All detected coordinates are mapped back to the original image.
+
+K =
+[[824.2732958   -2.01433856 495.15834418]
+ [  0.         776.89983492 338.79492894]
+ [  0.           0.           1.        ]]
+
+fx = 824.27329580 px
+fy = 776.89983492 px
+ox = 495.15834418 px
+oy = 338.79492894 px
+gamma = -2.01433856 px
+Overall reprojection RMSE = 5.35194768 px
+Total evaluated points = 17825
